@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-11-28",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
     "official_news_cards": 9,
     "steam_rss_items": 10,
-    "youtube_items": 7
+    "youtube_items": 8
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:0qrrDojG7jw",
+      "date": "2026-11-28",
+      "title": "ATEEZ (Seonghwa, Yunho, Yeosang) Marvel Rivals Collaboration | \"Doomsday\" Reveal",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=0qrrDojG7jw",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "official:41548_1320745",
       "date": "2026-11-25",
@@ -42,15 +51,6 @@
       "title": "Put your best plans to work and claim every prize! | Van Dyne: Idea Matrix Trailer | #MarvelRivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=QJ6c-6szRU4",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:8VK6tmpKer4",
-      "date": "2026-11-24",
-      "title": "A New Kind of Fun Is Opening in Times Square | Ghostworks Arcade Reveal | Marvel Rivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=8VK6tmpKer4",
       "source": "youtube",
       "source_label": "YouTube"
     },
