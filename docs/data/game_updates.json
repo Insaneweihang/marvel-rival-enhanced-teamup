@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-30",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,15 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:u_m2PuJVJBI",
+      "date": "2026-11-30",
+      "title": "The Game is On Across the Galaxy! | New Star-Lord Costume Reveal | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=u_m2PuJVJBI",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "youtube:0qrrDojG7jw",
       "date": "2026-11-28",
@@ -42,15 +51,6 @@
       "title": "Break every record in the lobby! | New Moon Knight Costume Reveal | #MarvelRivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=1QqZ9MlgaeE",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:QJ6c-6szRU4",
-      "date": "2026-11-24",
-      "title": "Put your best plans to work and claim every prize! | Van Dyne: Idea Matrix Trailer | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=QJ6c-6szRU4",
       "source": "youtube",
       "source_label": "YouTube"
     },
