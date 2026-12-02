@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,24 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:dBfxLQplBYo",
+      "date": "2026-12-01",
+      "title": "Burn with power to save two worlds | New Human Torch Costume Reveal | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=dBfxLQplBYo",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:YFgxf3_GSFo",
+      "date": "2026-12-01",
+      "title": "Cut through the shadows standing against you! | New Magik Costume Reveal | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=YFgxf3_GSFo",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "youtube:u_m2PuJVJBI",
       "date": "2026-11-30",
@@ -35,24 +53,6 @@
       "url": "https://www.marvelrivals.com/gameupdate/20261125/41548_1320745.html",
       "source": "official",
       "source_label": "Official site"
-    },
-    {
-      "id": "youtube:ULGv1EhffQQ",
-      "date": "2026-11-25",
-      "title": "We Kept These Deals Under Wraps Until Now! | Black Friday Sale | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=ULGv1EhffQQ",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:1QqZ9MlgaeE",
-      "date": "2026-11-25",
-      "title": "Break every record in the lobby! | New Moon Knight Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=1QqZ9MlgaeE",
-      "source": "youtube",
-      "source_label": "YouTube"
     },
     {
       "id": "official:41548_1319867",
