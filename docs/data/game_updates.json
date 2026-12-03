@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,33 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "official:41548_1321795",
+      "date": "2026-12-02",
+      "title": "Marvel Rivals Version 20261203 Patch Notes",
+      "category": "patch",
+      "url": "https://www.marvelrivals.com/gameupdate/20261202/41548_1321795.html",
+      "source": "official",
+      "source_label": "Official site"
+    },
+    {
+      "id": "youtube:inXNuNrcUVE",
+      "date": "2026-12-02",
+      "title": "Festive Throwback | Anniversary Festive Throwback Return Trailer | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=inXNuNrcUVE",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:SzBo8XW66Sc",
+      "date": "2026-12-02",
+      "title": "Soar above all who threaten the light! | New Storm Costume Reveal | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=SzBo8XW66Sc",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "youtube:dBfxLQplBYo",
       "date": "2026-12-01",
@@ -24,24 +51,6 @@
       "title": "Cut through the shadows standing against you! | New Magik Costume Reveal | #MarvelRivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=YFgxf3_GSFo",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:u_m2PuJVJBI",
-      "date": "2026-11-30",
-      "title": "The Game is On Across the Galaxy! | New Star-Lord Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=u_m2PuJVJBI",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:0qrrDojG7jw",
-      "date": "2026-11-28",
-      "title": "ATEEZ (Seonghwa, Yunho, Yeosang) Marvel Rivals Collaboration | \"Doomsday\" Reveal",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=0qrrDojG7jw",
       "source": "youtube",
       "source_label": "YouTube"
     },
@@ -105,15 +114,6 @@
       "title": "Marvel Rivals Version 20261105 Patch Notes",
       "category": "patch",
       "url": "https://www.marvelrivals.com/gameupdate/20261104/41548_1318632.html",
-      "source": "official",
-      "source_label": "Official site"
-    },
-    {
-      "id": "official:40955_1318635",
-      "date": "2026-11-04",
-      "title": "Marvel Rivals Teams Up With RESPAWN By Razer For A Limited Edition Gum & Mints Collection",
-      "category": "news",
-      "url": "https://www.marvelrivals.com/announcements/20261104/40955_1318635.html",
       "source": "official",
       "source_label": "Official site"
     }
