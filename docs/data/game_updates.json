@@ -1,14 +1,41 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
     "official_news_cards": 9,
     "steam_rss_items": 10,
-    "youtube_items": 8
+    "youtube_items": 10
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:uVoeYipyFHc",
+      "date": "2026-12-04",
+      "title": "Ignite the dance floor and join us with your moves, Rivals! | #MarvelRivals #ATEEZ #Doomsday #에이티즈",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=uVoeYipyFHc",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:rA1r7q3S6hc",
+      "date": "2026-12-04",
+      "title": "Claim 200 units and Jeff's Belt Out emote for FREE! on Dec 6 UTC | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=rA1r7q3S6hc",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:FrX0UQZmyYA",
+      "date": "2026-12-04",
+      "title": "Turn Your Volume All the Way Up for “Doomsday”! | ATEEZ (Seonghwa, Yunho, Yeosang) & Marvel Rivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=FrX0UQZmyYA",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "official:41548_1321795",
       "date": "2026-12-02",
@@ -24,33 +51,6 @@
       "title": "Festive Throwback | Anniversary Festive Throwback Return Trailer | #MarvelRivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=inXNuNrcUVE",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:SzBo8XW66Sc",
-      "date": "2026-12-02",
-      "title": "Soar above all who threaten the light! | New Storm Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=SzBo8XW66Sc",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:dBfxLQplBYo",
-      "date": "2026-12-01",
-      "title": "Burn with power to save two worlds | New Human Torch Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=dBfxLQplBYo",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:YFgxf3_GSFo",
-      "date": "2026-12-01",
-      "title": "Cut through the shadows standing against you! | New Magik Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=YFgxf3_GSFo",
       "source": "youtube",
       "source_label": "YouTube"
     },
