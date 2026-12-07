@@ -1,38 +1,47 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
     "official_news_cards": 9,
     "steam_rss_items": 10,
-    "youtube_items": 10
+    "youtube_items": 15
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
     {
-      "id": "youtube:shJRFa9ZVvk",
-      "date": "2026-12-05",
-      "title": "Ignite the dance floor and join us with your moves, Rivals! | #MarvelRivals #ATEEZ #Doomsday #에이티즈",
+      "id": "youtube:g24nNeW5yTo",
+      "date": "2026-12-06",
+      "title": "A Special Message from Guangguang | Second Anniversary Celebration | #marvelrivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=shJRFa9ZVvk",
+      "url": "https://www.youtube.com/watch?v=g24nNeW5yTo",
       "source": "youtube",
       "source_label": "YouTube"
     },
     {
-      "id": "youtube:rA1r7q3S6hc",
-      "date": "2026-12-04",
-      "title": "Claim 200 units and Jeff's Belt Out emote for FREE! on Dec 6 UTC | #MarvelRivals",
+      "id": "youtube:eTr7sFrtU50",
+      "date": "2026-12-06",
+      "title": "Arts from Our Fan Artists | Second Anniversary Celebration | #MarvelRivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=rA1r7q3S6hc",
+      "url": "https://www.youtube.com/watch?v=eTr7sFrtU50",
       "source": "youtube",
       "source_label": "YouTube"
     },
     {
-      "id": "youtube:FrX0UQZmyYA",
-      "date": "2026-12-04",
-      "title": "Turn Your Volume All the Way Up for “Doomsday”! | ATEEZ (Seonghwa, Yunho, Yeosang) & Marvel Rivals",
+      "id": "youtube:cwx1EMRvZOc",
+      "date": "2026-12-06",
+      "title": "Messages from Our Dev Team – Part 2 | Second Anniversary Celebration | #MarvelRivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=FrX0UQZmyYA",
+      "url": "https://www.youtube.com/watch?v=cwx1EMRvZOc",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:TMeUe9zQgbQ",
+      "date": "2026-12-06",
+      "title": "Messages from Our Cosplayers | Second Anniversary Celebration | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=TMeUe9zQgbQ",
       "source": "youtube",
       "source_label": "YouTube"
     },
@@ -44,15 +53,6 @@
       "url": "https://www.marvelrivals.com/gameupdate/20261202/41548_1321795.html",
       "source": "official",
       "source_label": "Official site"
-    },
-    {
-      "id": "youtube:inXNuNrcUVE",
-      "date": "2026-12-02",
-      "title": "Festive Throwback | Anniversary Festive Throwback Return Trailer | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=inXNuNrcUVE",
-      "source": "youtube",
-      "source_label": "YouTube"
     },
     {
       "id": "official:41548_1320745",
