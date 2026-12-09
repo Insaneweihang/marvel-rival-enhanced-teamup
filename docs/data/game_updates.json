@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-09",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -10,38 +10,56 @@
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
     {
-      "id": "youtube:g24nNeW5yTo",
-      "date": "2026-12-06",
-      "title": "A Special Message from Guangguang | Second Anniversary Celebration | #marvelrivals",
+      "id": "official:40954_1322406",
+      "date": "2026-12-09",
+      "title": "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals",
+      "category": "dev",
+      "url": "https://www.marvelrivals.com/devdiaries/20261209/40954_1322406.html",
+      "source": "official",
+      "source_label": "Official site"
+    },
+    {
+      "id": "official:41667_1322307",
+      "date": "2026-12-08",
+      "title": "Marvel Rivals Version 20261211 Balance Post",
+      "category": "balance",
+      "url": "https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html",
+      "source": "official",
+      "source_label": "Official site"
+    },
+    {
+      "id": "youtube:qYObbMEqybE",
+      "date": "2026-12-08",
+      "title": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=g24nNeW5yTo",
+      "url": "https://www.youtube.com/watch?v=qYObbMEqybE",
       "source": "youtube",
       "source_label": "YouTube"
     },
     {
-      "id": "youtube:eTr7sFrtU50",
-      "date": "2026-12-06",
-      "title": "Arts from Our Fan Artists | Second Anniversary Celebration | #MarvelRivals",
+      "id": "youtube:dO87bafAnKc",
+      "date": "2026-12-08",
+      "title": "Dracula: Lord of Darkness | Character Reveal Trailer | #MarvelRivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=eTr7sFrtU50",
+      "url": "https://www.youtube.com/watch?v=dO87bafAnKc",
       "source": "youtube",
       "source_label": "YouTube"
     },
     {
-      "id": "youtube:cwx1EMRvZOc",
-      "date": "2026-12-06",
-      "title": "Messages from Our Dev Team – Part 2 | Second Anniversary Celebration | #MarvelRivals",
+      "id": "youtube:WDUfE5I2RLE",
+      "date": "2026-12-08",
+      "title": "Spider-Man Puts On His Winter Coat! | Spider-Man's New Costume Reveal | #MarvelRivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=cwx1EMRvZOc",
+      "url": "https://www.youtube.com/watch?v=WDUfE5I2RLE",
       "source": "youtube",
       "source_label": "YouTube"
     },
     {
-      "id": "youtube:TMeUe9zQgbQ",
-      "date": "2026-12-06",
-      "title": "Messages from Our Cosplayers | Second Anniversary Celebration | #MarvelRivals",
+      "id": "youtube:Pj93daDxMkw",
+      "date": "2026-12-08",
+      "title": "Natasha Dances With Danger and Grace! | Black Widow's New Costume Reveal | #MarvelRivals",
       "category": "video",
-      "url": "https://www.youtube.com/watch?v=TMeUe9zQgbQ",
+      "url": "https://www.youtube.com/watch?v=Pj93daDxMkw",
       "source": "youtube",
       "source_label": "YouTube"
     },
@@ -96,24 +114,6 @@
       "title": "Marvel Rivals Version 20261113 Balance Post",
       "category": "balance",
       "url": "https://www.marvelrivals.com/balancepost/20261110/41667_1319209.html",
-      "source": "official",
-      "source_label": "Official site"
-    },
-    {
-      "id": "steam:703283562262039667",
-      "date": "2026-11-05",
-      "title": "Marvel Rivals Teams Up with RESPAWN By Razer",
-      "category": "news",
-      "url": "https://store.steampowered.com/news/app/2767030/view/703283562262039667",
-      "source": "steam",
-      "source_label": "Steam"
-    },
-    {
-      "id": "official:41548_1318632",
-      "date": "2026-11-04",
-      "title": "Marvel Rivals Version 20261105 Patch Notes",
-      "category": "patch",
-      "url": "https://www.marvelrivals.com/gameupdate/20261104/41548_1318632.html",
       "source": "official",
       "source_label": "Official site"
     }
