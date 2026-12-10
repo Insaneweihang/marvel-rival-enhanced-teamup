@@ -10,6 +10,15 @@
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
     {
+      "id": "official:41548_1322474",
+      "date": "2026-12-09",
+      "title": "Marvel Rivals Version 20261211 Patch Notes - Season 11.5 Begins!",
+      "category": "patch",
+      "url": "https://www.marvelrivals.com/gameupdate/20261209/41548_1322474.html",
+      "source": "official",
+      "source_label": "Official site"
+    },
+    {
       "id": "official:40954_1322406",
       "date": "2026-12-09",
       "title": "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals",
@@ -17,6 +26,24 @@
       "url": "https://www.marvelrivals.com/devdiaries/20261209/40954_1322406.html",
       "source": "official",
       "source_label": "Official site"
+    },
+    {
+      "id": "youtube:kwufQi4LOeA",
+      "date": "2026-12-09",
+      "title": "MARVEL RIVALS: Galactic Tunes Vol. 3 Original Video Game Soundtrack is Available Now | #marvelrivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=kwufQi4LOeA",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:BTiW9YHoaxE",
+      "date": "2026-12-09",
+      "title": "Unlock Gorr's Holiday Costume FOR FREE! | Merry Winter Night Event | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=BTiW9YHoaxE",
+      "source": "youtube",
+      "source_label": "YouTube"
     },
     {
       "id": "official:41667_1322307",
@@ -30,18 +57,9 @@
     {
       "id": "youtube:qYObbMEqybE",
       "date": "2026-12-08",
-      "title": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+      "title": "Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=qYObbMEqybE",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:dO87bafAnKc",
-      "date": "2026-12-08",
-      "title": "Dracula: Lord of Darkness | Character Reveal Trailer | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=dO87bafAnKc",
       "source": "youtube",
       "source_label": "YouTube"
     },
@@ -51,15 +69,6 @@
       "title": "Spider-Man Puts On His Winter Coat! | Spider-Man's New Costume Reveal | #MarvelRivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=WDUfE5I2RLE",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:Pj93daDxMkw",
-      "date": "2026-12-08",
-      "title": "Natasha Dances With Danger and Grace! | Black Widow's New Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=Pj93daDxMkw",
       "source": "youtube",
       "source_label": "YouTube"
     },
@@ -105,15 +114,6 @@
       "title": "Marvel Rivals Version 20261113 Patch Notes - Season 11 Arrives",
       "category": "patch",
       "url": "https://www.marvelrivals.com/gameupdate/20261111/41548_1319332.html",
-      "source": "official",
-      "source_label": "Official site"
-    },
-    {
-      "id": "official:41667_1319209",
-      "date": "2026-11-10",
-      "title": "Marvel Rivals Version 20261113 Balance Post",
-      "category": "balance",
-      "url": "https://www.marvelrivals.com/balancepost/20261110/41667_1319209.html",
       "source": "official",
       "source_label": "Official site"
     }
