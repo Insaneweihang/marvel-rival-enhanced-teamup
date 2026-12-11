@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,24 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "official:40955_1322608",
+      "date": "2026-12-10",
+      "title": "20261211 MRC Supplementary Notice - Marvel Rivals Championship Season 11 Schedule Adjustments",
+      "category": "news",
+      "url": "https://www.marvelrivals.com/announcements/20261210/40955_1322608.html",
+      "source": "official",
+      "source_label": "Official site"
+    },
+    {
+      "id": "youtube:p2ocEK3AppE",
+      "date": "2026-12-10",
+      "title": "Happy Rivals' Day from ATEEZ! ✨ | 2nd Anniversary Celebration | #MarvelRivals #ATEEZ #에이티즈",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=p2ocEK3AppE",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "official:41548_1322474",
       "date": "2026-12-09",
@@ -64,15 +82,6 @@
       "source_label": "YouTube"
     },
     {
-      "id": "youtube:WDUfE5I2RLE",
-      "date": "2026-12-08",
-      "title": "Spider-Man Puts On His Winter Coat! | Spider-Man's New Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=WDUfE5I2RLE",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
       "id": "official:41548_1321795",
       "date": "2026-12-02",
       "title": "Marvel Rivals Version 20261203 Patch Notes",
@@ -105,15 +114,6 @@
       "title": "Season 11: Doomsday // Dev Vision Vol. 23 | Marvel Rivals",
       "category": "dev",
       "url": "https://www.marvelrivals.com/devdiaries/20261112/40954_1319403.html",
-      "source": "official",
-      "source_label": "Official site"
-    },
-    {
-      "id": "official:41548_1319332",
-      "date": "2026-11-11",
-      "title": "Marvel Rivals Version 20261113 Patch Notes - Season 11 Arrives",
-      "category": "patch",
-      "url": "https://www.marvelrivals.com/gameupdate/20261111/41548_1319332.html",
       "source": "official",
       "source_label": "Official site"
     }
