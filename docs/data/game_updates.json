@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,15 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:m9ymll6HJMk",
+      "date": "2026-12-11",
+      "title": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=m9ymll6HJMk",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "official:40955_1322608",
       "date": "2026-12-10",
@@ -71,15 +80,6 @@
       "url": "https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html",
       "source": "official",
       "source_label": "Official site"
-    },
-    {
-      "id": "youtube:qYObbMEqybE",
-      "date": "2026-12-08",
-      "title": "Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=qYObbMEqybE",
-      "source": "youtube",
-      "source_label": "YouTube"
     },
     {
       "id": "official:41548_1321795",
