@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-14",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,15 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:XgaWdxLfkc4",
+      "date": "2026-12-14",
+      "title": "Bucky Brings a Metal Fist to Doomsday! | Winter Soldier's New Costume Reveal | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=XgaWdxLfkc4",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "youtube:m9ymll6HJMk",
       "date": "2026-12-11",
@@ -60,15 +69,6 @@
       "title": "MARVEL RIVALS: Galactic Tunes Vol. 3 Original Video Game Soundtrack is Available Now | #marvelrivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=kwufQi4LOeA",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:BTiW9YHoaxE",
-      "date": "2026-12-09",
-      "title": "Unlock Gorr's Holiday Costume FOR FREE! | Merry Winter Night Event | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=BTiW9YHoaxE",
       "source": "youtube",
       "source_label": "YouTube"
     },
