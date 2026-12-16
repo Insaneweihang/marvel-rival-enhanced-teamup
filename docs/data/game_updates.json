@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,24 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:ufX9JSzUQEQ",
+      "date": "2026-12-15",
+      "title": "A Legend Returns Just in Time for Doomsday! 🛡️ | Captain America's New Costume | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=ufX9JSzUQEQ",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:Xjw-8E9EsLg",
+      "date": "2026-12-15",
+      "title": "Face the Doomsday | Claim Your Free Magneto Costume from the New Mode | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=Xjw-8E9EsLg",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "youtube:XgaWdxLfkc4",
       "date": "2026-12-14",
@@ -37,15 +55,6 @@
       "source_label": "Official site"
     },
     {
-      "id": "youtube:p2ocEK3AppE",
-      "date": "2026-12-10",
-      "title": "Happy Rivals' Day from ATEEZ! ✨ | 2nd Anniversary Celebration | #MarvelRivals #ATEEZ #에이티즈",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=p2ocEK3AppE",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
       "id": "official:41548_1322474",
       "date": "2026-12-09",
       "title": "Marvel Rivals Version 20261211 Patch Notes - Season 11.5 Begins!",
@@ -62,15 +71,6 @@
       "url": "https://www.marvelrivals.com/devdiaries/20261209/40954_1322406.html",
       "source": "official",
       "source_label": "Official site"
-    },
-    {
-      "id": "youtube:kwufQi4LOeA",
-      "date": "2026-12-09",
-      "title": "MARVEL RIVALS: Galactic Tunes Vol. 3 Original Video Game Soundtrack is Available Now | #marvelrivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=kwufQi4LOeA",
-      "source": "youtube",
-      "source_label": "YouTube"
     },
     {
       "id": "official:41667_1322307",
