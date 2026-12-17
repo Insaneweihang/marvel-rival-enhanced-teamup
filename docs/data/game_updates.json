@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,33 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "official:41548_1323098",
+      "date": "2026-12-16",
+      "title": "Marvel Rivals Version 20261217 Patch Notes",
+      "category": "patch",
+      "url": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
+      "source": "official",
+      "source_label": "Official site"
+    },
+    {
+      "id": "youtube:og9xYMgQg7E",
+      "date": "2026-12-16",
+      "title": "Get new Nightcrawler costume for Free | Doomsday New Event Trailer | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=og9xYMgQg7E",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:2E4vwslwmJw",
+      "date": "2026-12-16",
+      "title": "Witness the rage of the Thunderstorm on Twitch & TikTok | Thor's Doomsday Thunderstorm Costume",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=2E4vwslwmJw",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "youtube:ufX9JSzUQEQ",
       "date": "2026-12-15",
@@ -24,24 +51,6 @@
       "title": "Face the Doomsday | Claim Your Free Magneto Costume from the New Mode | #MarvelRivals",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=Xjw-8E9EsLg",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:XgaWdxLfkc4",
-      "date": "2026-12-14",
-      "title": "Bucky Brings a Metal Fist to Doomsday! | Winter Soldier's New Costume Reveal | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=XgaWdxLfkc4",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:m9ymll6HJMk",
-      "date": "2026-12-11",
-      "title": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=m9ymll6HJMk",
       "source": "youtube",
       "source_label": "YouTube"
     },
@@ -105,15 +114,6 @@
       "title": "Marvel Rivals Version 20261119 Patch Notes",
       "category": "patch",
       "url": "https://www.marvelrivals.com/gameupdate/20261118/41548_1319867.html",
-      "source": "official",
-      "source_label": "Official site"
-    },
-    {
-      "id": "official:40954_1319403",
-      "date": "2026-11-12",
-      "title": "Season 11: Doomsday // Dev Vision Vol. 23 | Marvel Rivals",
-      "category": "dev",
-      "url": "https://www.marvelrivals.com/devdiaries/20261112/40954_1319403.html",
       "source": "official",
       "source_label": "Official site"
     }
