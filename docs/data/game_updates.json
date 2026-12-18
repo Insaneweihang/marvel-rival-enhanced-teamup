@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "source": "Marvel Rivals official news, Steam and YouTube",
   "source_url": "https://www.marvelrivals.com/news/",
   "sources_checked": {
@@ -9,6 +9,24 @@
   },
   "disclaimer": "Unofficial fan project. Headlines link to the official posts.",
   "items": [
+    {
+      "id": "youtube:uoX8x85Wx10",
+      "date": "2026-12-17",
+      "title": "Devil Dino Joins the Party | New PvP Mode: Jeff's Winter Splash Festival | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=uoX8x85Wx10",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
+    {
+      "id": "youtube:u0B1p5VfB_o",
+      "date": "2026-12-17",
+      "title": "Path to Doomsday - Avengers: Doomsday PVE mode Is Live | Unlock Free Magneto Costume | #MarvelRivals",
+      "category": "video",
+      "url": "https://www.youtube.com/watch?v=u0B1p5VfB_o",
+      "source": "youtube",
+      "source_label": "YouTube"
+    },
     {
       "id": "official:41548_1323098",
       "date": "2026-12-16",
@@ -33,24 +51,6 @@
       "title": "Witness the rage of the Thunderstorm on Twitch & TikTok | Thor's Doomsday Thunderstorm Costume",
       "category": "video",
       "url": "https://www.youtube.com/watch?v=2E4vwslwmJw",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:ufX9JSzUQEQ",
-      "date": "2026-12-15",
-      "title": "A Legend Returns Just in Time for Doomsday! 🛡️ | Captain America's New Costume | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=ufX9JSzUQEQ",
-      "source": "youtube",
-      "source_label": "YouTube"
-    },
-    {
-      "id": "youtube:Xjw-8E9EsLg",
-      "date": "2026-12-15",
-      "title": "Face the Doomsday | Claim Your Free Magneto Costume from the New Mode | #MarvelRivals",
-      "category": "video",
-      "url": "https://www.youtube.com/watch?v=Xjw-8E9EsLg",
       "source": "youtube",
       "source_label": "YouTube"
     },
